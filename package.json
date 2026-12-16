@@ -10,7 +10,7 @@
     "format": "prettier --write \"src/**/*.{ts,tsx}\" \"scripts/**/*.mjs\" package.json tsconfig.json"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.544",
+    "@remotion/cli": "4.0.550",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "remotion": "4.0.544"
