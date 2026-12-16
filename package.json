@@ -20,5 +20,8 @@
     "@types/react-dom": "19.2.2",
     "prettier": "^3.9.6",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "semver@7.5.3": "7.8.6"
   }
 }
